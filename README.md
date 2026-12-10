@@ -2,6 +2,8 @@
 
 นายนิติภูมิ มอญดี รหัสนักศึกษา 68130231 (3 ตัวท้าย = 231)
 
+รายงาน: [report/report.pdf](report/report.pdf) · ผลการทดสอบ: [report/test.pdf](report/test.pdf)
+
 | URL | แอป | การทำงาน |
 |---|---|---|
 | `www.id-231.com/about` | app-about | แสดงรูป ชื่อ และรหัสนักศึกษา |
