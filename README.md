@@ -47,8 +47,8 @@ outputs/                         output จริงของทุกคำส�
 1. บนเครื่อง control-plane
 
 ```bash
-git clone https://github.com/nitipoommorndee-wq/ct655-k8s-ingress-id231.git
-cd ct655-k8s-ingress-id231
+git clone https://github.com/nitipoommorndee-wq/ct655-ingress-id231.git
+cd ct655-ingress-id231
 ./deploy.sh
 ```
 

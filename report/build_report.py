@@ -191,7 +191,7 @@ thead th {{ background:#123a7a; color:#fff; }}
 td code {{ font-size: 8.4pt; }}
 """
 WHO = '<div class="who-top">นายนิติภูมิ มอญดี &nbsp; รหัสนักศึกษา 68130231</div>'
-REPO = "https://github.com/nitipoommorndee-wq/ct655-k8s-ingress-id231"
+REPO = "https://github.com/nitipoommorndee-wq/ct655-ingress-id231"
 
 REPORT = f"""<!doctype html><html lang="th"><head><meta charset="utf-8"><title>CT655 K8s Ingress id-231</title><style>{CSS}</style></head><body>
 {WHO}
